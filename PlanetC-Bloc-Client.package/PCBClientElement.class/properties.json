@@ -1,0 +1,31 @@
+{
+	"commentStamp" : "<historical>",
+	"super" : "BlElement",
+	"category" : "PlanetC-Bloc-Client-UI",
+	"classinstvars" : [ ],
+	"pools" : [ ],
+	"classvars" : [ ],
+	"instvars" : [
+		"client",
+		"loginBox",
+		"nameField",
+		"loginMessage",
+		"waitingBox",
+		"waitingLabel",
+		"gameBox",
+		"roleLabel",
+		"timerLabel",
+		"actionButton",
+		"statusLabel",
+		"instructionsLabel",
+		"trayLabel",
+		"noticeLabel",
+		"bannerLabel",
+		"board",
+		"cellElements",
+		"resultBox",
+		"chart"
+	],
+	"name" : "PCBClientElement",
+	"type" : "normal"
+}

@@ -1,0 +1,1 @@
+I stand for a PCBConnection in tests: I keep what the client sends.

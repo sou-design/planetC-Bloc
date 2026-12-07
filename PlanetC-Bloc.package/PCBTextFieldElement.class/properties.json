@@ -1,0 +1,17 @@
+{
+	"commentStamp" : "<historical>",
+	"super" : "BlElement",
+	"category" : "PlanetC-Bloc-UI",
+	"classinstvars" : [ ],
+	"pools" : [ ],
+	"classvars" : [ ],
+	"instvars" : [
+		"text",
+		"placeholder",
+		"textElement",
+		"maxSize",
+		"acceptAction"
+	],
+	"name" : "PCBTextFieldElement",
+	"type" : "normal"
+}

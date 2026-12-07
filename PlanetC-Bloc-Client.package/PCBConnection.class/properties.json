@@ -1,0 +1,24 @@
+{
+	"commentStamp" : "<historical>",
+	"super" : "Object",
+	"category" : "PlanetC-Bloc-Client-Network",
+	"classinstvars" : [ ],
+	"pools" : [ ],
+	"classvars" : [ ],
+	"instvars" : [
+		"url",
+		"name",
+		"token",
+		"player",
+		"mutex",
+		"running",
+		"attempts",
+		"lastMessageAt",
+		"readProcess",
+		"heartbeatProcess",
+		"onMessage",
+		"onStatus"
+	],
+	"name" : "PCBConnection",
+	"type" : "normal"
+}

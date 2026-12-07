@@ -1,0 +1,21 @@
+{
+	"commentStamp" : "<historical>",
+	"super" : "SpPresenter",
+	"category" : "PlanetC-Bloc-Client-Cormas",
+	"classinstvars" : [ ],
+	"pools" : [ ],
+	"classvars" : [ ],
+	"instvars" : [
+		"game",
+		"players",
+		"nameInput",
+		"openButton",
+		"playersTable",
+		"closeButton",
+		"closeAllButton",
+		"refreshButton",
+		"statusLabel"
+	],
+	"name" : "PCBBlocPlayersPresenter",
+	"type" : "normal"
+}

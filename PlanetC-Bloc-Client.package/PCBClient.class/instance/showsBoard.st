@@ -1,0 +1,3 @@
+testing
+showsBoard
+	^ finalResults isNil

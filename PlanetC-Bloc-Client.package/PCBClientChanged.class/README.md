@@ -1,0 +1,1 @@
+Announced by a PCBClient each time what the player sees may have changed.

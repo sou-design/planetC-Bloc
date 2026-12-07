@@ -1,0 +1,14 @@
+{
+	"commentStamp" : "<historical>",
+	"super" : "Object",
+	"category" : "PlanetC-Bloc-Client-Tests",
+	"classinstvars" : [ ],
+	"pools" : [ ],
+	"classvars" : [ ],
+	"instvars" : [
+		"sent",
+		"stopped"
+	],
+	"name" : "PCBFakeConnection",
+	"type" : "normal"
+}

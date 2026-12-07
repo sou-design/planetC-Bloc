@@ -1,0 +1,13 @@
+{
+	"commentStamp" : "<historical>",
+	"super" : "PCBCell",
+	"category" : "PlanetC-Bloc-Client-Model",
+	"classinstvars" : [ ],
+	"pools" : [ ],
+	"classvars" : [ ],
+	"instvars" : [
+		"counts"
+	],
+	"name" : "PCBClientCell",
+	"type" : "normal"
+}

@@ -1,0 +1,1 @@
+I check that the Bloc player window is built from the generic PlanetC-Bloc components and follows its PCBClient.

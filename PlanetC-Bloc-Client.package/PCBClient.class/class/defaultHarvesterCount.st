@@ -1,0 +1,3 @@
+accessing
+defaultHarvesterCount
+	^ 4

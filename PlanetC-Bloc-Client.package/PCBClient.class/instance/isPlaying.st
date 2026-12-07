@@ -1,0 +1,3 @@
+testing
+isPlaying
+	^ view = #game

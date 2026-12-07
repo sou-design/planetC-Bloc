@@ -1,4 +1,4 @@
-accessing
+as yet unclassified
 resultsTableFor: roundIndexes
 	| showTotal columns table cell line |
 	showTotal := game isOver.

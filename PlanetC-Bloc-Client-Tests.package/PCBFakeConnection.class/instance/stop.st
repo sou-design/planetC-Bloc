@@ -1,0 +1,3 @@
+protocol
+stop
+	stopped := true
